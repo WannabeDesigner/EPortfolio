@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Quinn Kientop | Computer Science Major.
+  </title>
+
+  <meta name="description" content="Add small description of yourslef.">
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <!-- ***** Header ***** -->
+
+  <header class="header" role="banner" id="top">
+    <div class="row">
+      <nav class="nav" role="navigation">
+        <ul class="nav__items">
+          <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">About</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header__text-box row">
+      <div class="header__text">
+        <h1 class="heading-primary">
+          <!-- Replace the following name with your name -->
+          <span>Quinn Kientop</span>
+        </h1>
+        <!-- Put a small paragraph about yourself -->
+        <p>A Computer Science Major from Wisconsin</p>
+        <a href="#contact" class="btn btn--pink">To get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+
+    <!-- ***** Self-Assessment *****  -->
+    <section class="self-assessment" id="self-assessment">
+      <div class="row">
+        <h2>A Recent Self-Assessment</h2>
+        <div class="work__text">
+          <p> Working on my coursework here at SNHU has given me information on a wide-variety of topics from Computer
+            Graphics, to Database work, and even Rigorous Testing of Software to find and head off any technical issues
+            that may arise whatever the reason just to name a few. While I’m open to using any of these skills mentioned
+            or otherwise, I find myself stronger at developing and testing software. I’ve come to appreciate this
+            strength over my interactions with software using Java, Keras, C++, MongoDB, Mongoose, Node.js and more with
+            my work in creating a solid foundation with comments and tests where applicable. During the Modern Trends
+            course I worked with neural networks or ‘agents’ using keras to perform actions such as creating an
+            autonomous player for a maze-navigating treasure game. The software for that was centered more on how I
+            wanted the agent to learn and the rules around said learning to cut off any possible outlier behaviors.
+            Further still in the Mobile Development Course I used Android’s App development tools to create a simple app
+            for weight tracking that utilized different pages, such as forms, to break the information down to an
+            efficient means of navigating the app for new and consistent users.
+            </p>
+            <p></p>
+            Here at SNHU, as mentioned before, I’ve had the pleasure of working with a diverse catalogue of projects and
+            reasoning given to me by “client scenarios” that I would need to correctly identify the important
+            information and then create a product tailored towards those needs. I’ve worked with RESTful APIs and
+            utilized Maven to check for security concerns in my existing API work and can correctly navigate and
+            catalogue the most important faultpoints according to the report Maven gives me. While not something I dealt
+            with as much here at SNHU due to transferring in late in my college career, I was a Programming Lead for a
+            game called Divining Rods showcased at the UW Stout 2023 Game Expo which called on me to coordinate with
+            programmers, artists, and our sound team to make sure that the project was running smoothly and also handle
+            any concerns before they blew out of control.
+            </p>
+            <p>
+            Included at the moment, in the below portfolio, are artifacts from Computer Graphics, Software Analysis and
+            Testing, and Database Management. The first, Computer Graphics, we were tasked with creating a stillpiece 3D
+            environment with camera controls that showcased textures, lighting, the creation of complex shapes and the
+            usage of perspectives. The connection to the openGL library and the initial launch of the window were
+            provided, but the creation of the environment and the elements within are my work. The artifact from
+            Software Analysis and Testing was the creation and testing of initially small address book oriented classes
+            working in tandem, one to create the addresses and the other to combine into a hashmap for the book itself.
+            Not only did I perform the above, I also went in and created more methods with different data structures and
+            end-to-end tests proving they could perform similar work in their unique ways, and that I knew how to handle
+            more direct tests. Finally the last artifact was from my Database Management project, which initially
+            focused on CRUD methodology to interact with a database. The database in question was an animal shelter
+            database that we had added and made interactions secure with alongside displaying a webpage that showcased
+            the proper communication between the site and the database to update maps in real-time based on preset
+            filters and user highlighting. I further added to my CRUD methods to allow for more specific commands and
+            efficient handling of my first attempt at the project. I also overhauled how information between the webpage
+            and the database was handled so that it could more efficiently navigate, filter, and update the page based
+            on the database information and/or the filters involved.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+
+
+    <!-- ***** Work ***** -->
+
+    <section class="work" id="work">
+      <div class="row">
+        <h2>Artifacts</h2>
+        <div class="work__boxes">
+
+          <!-- Each div with the work__box class is a project. -->
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Computer Graphics 3D Environment</h3>
+              <p>
+                A still 3D environment with textures, complex shapes, and lighting with camera controls.
+              </p>
+              <ul class="work__list">
+                <li>OpenGL</li>
+                <li>C++</li>
+              </ul>
+
+              <div class="work__links">
+                <a target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/WannabeDesigner/Computer-Graphics-Artifact" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+             <!-- <img src="./images/project-1.png" class="work__image" alt="Project 1" /> -->
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Software Testing</h3>
+              <p>
+                Two classes meant to work in tandem to function as a form of address book.
+                Complete with secondary data structure alternatives that are hard tested to demonstrate both methods.
+              </p>
+              <ul class="work__list">
+                <li>Java</li>
+                <li>JavaTest files</li>
+              </ul>
+
+              <div class="work__links">
+                <a class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/WannabeDesigner/Software-Test-Artifact" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code"  alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+            <!--  <img src="./images/project-2.png" class="work__image" alt="Project " /> -->
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Database Reading and Web Display</h3>
+              <p>
+                  A CRUD methodology of reading a database with MongoDB and Mongoose.
+                  Also contains an ipynb file for reading from a database with the CRUD methods to
+                  read, filter and display from the database. Namely displaying a Geo map and Pie Chart
+                  that utilize filters to change what information is counted.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>HTML</li>
+                <li>Mongoose</li>
+                <li>MongoDB</li>
+              </ul>
+
+              <div class="work__links">
+                <a class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/WannabeDesigner/CRUD-and-Database-Artiface" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+        <!--  <img src="./images/project-3.png" class="work__image" alt="Project 3" /> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** About ***** -->
+
+    <section class="about" id="about">
+      <div class="row">
+        <h2>About Me</h2>
+        <div class="about__content">
+          <div class="about__text">
+            <p>
+              I'm a Computer Science Major with a wide variety of languages and tools I've worked with. My most frequent
+              are Java, C++, C#, MySQL and recently Mongoose and MongoDB for some more recent database projects. 
+              My main strengths are around software development and testing
+              which helps in environments where I'm learning something new.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ***** Contact ***** -->
+
+  <section class="contact" id="contact">
+    <div class="row">
+      <h2>Get in Touch</h2>
+      <div class="contact__info">
+        <p>
+          If you want to reach me the best way is through email. I check it frequently enough that I'm confident in
+          responding within 48 hours.
+          I'm open to talking code, learning new things, and I'm currently looking for work, alongside any number of
+          other topics. The worst I can do
+          is simply send an email back that I can't for whatever reason at the time.
+        </p>
+        <a href="mailto:quinnkientop@gmail.com.com" class="btn">quinnkientop@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
